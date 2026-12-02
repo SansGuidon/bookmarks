@@ -2186,6 +2186,7 @@ See also [Accessibility (a11y)](#accessibility-a11y) && [Performance](#performan
  :video_game:
 * [Viking Board Game](https://www.homespunweb.co.uk/vikings/) - Play Hnefatafl in your browser. Hnefatafl is a Viking game of strategy for two players. Each player has an army of warriors and tries to out-think his or her opponent.
 * [Des jeux et des mots](https://desjeuxetdesmots.com/) - 🇫🇷 [FR] Prendre le temps d'écouter celles et ceux qui prennent le temps d'analyser vos jeux favoris. Moteur de recherche des podcasts et vidéos qui parlent de vos jeux favoris.
+* [Ant Games](https://antgames.ai/) - Free original instant-play browser games (no sign-up, nothing to install, no pay to win; also available in French): Warship Workshop, Bridge Stress Test, Scarecrow Smasher, and Star Against the Dark.
 
 ## Board games :game_die:
 * [BoardGameGeek](https://boardgamegeek.com/) - most complete board game database that holds tons of reviews, images and videos
